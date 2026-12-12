@@ -1,0 +1,46 @@
+{
+    "magic": "dsg.config.meta",
+    "version": "1.0",
+    "contents": {
+        "appExtraEnvironments": {
+            "value": [],
+            "serial": 0,
+            "flags": [],
+            "name": "Launching app with extra environments",
+            "name[zh_CN]": "启动应用时附加额外环境变量",
+            "description": "Launching app with extra environments",
+            "permissions": "readwrite",
+            "visibility": "private"
+        },
+        "appEnvironmentsBlacklist": {
+            "value": [],
+            "serial": 0,
+            "flags": [],
+            "name": "Ignore blacklisted environment variables before launching app",
+            "name[zh_CN]": "启动应用时取消某些环境变量",
+            "description": "Ignore blacklisted environment variables before launching app",
+            "permissions": "readwrite",
+            "visibility": "private"
+        },
+        "thpMode": {
+            "value": "force_enable",
+            "serial": 0,
+            "flags": [],
+            "name": "Transparent Huge Pages mode for the application cgroup",
+            "name[zh_CN]": "应用 cgroup 的透明大页模式",
+            "description": "Writes memory.thp_mode of the application's cgroup. Valid values: inherit, default, disable, force_enable.",
+            "permissions": "readwrite",
+            "visibility": "private"
+        },
+        "skipEventAppIds": {
+            "value": ["dde-file-manager"],
+            "serial": 0,
+            "flags": [],
+            "name": "Skip event reporting for these application IDs",
+            "name[zh_CN]": "跳过这些应用的埋点上报",
+            "description": "Applications that report events by themselves; application-manager will skip duplicate reporting.",
+            "permissions": "readonly",
+            "visibility": "private"
+        }
+    }
+}
